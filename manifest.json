@@ -1,0 +1,28 @@
+{
+  "slug": "mp-cashflow-d-zero-reconciler",
+  "name": "MP-Cashflow-D-Zero-Reconciler",
+  "platform": "mercadopago",
+  "niche": "Mercado Pago Developers & App Store • Financial Reconciliation & Liquidity Management",
+  "pitch_summary": "Automates the reconciliation of net settlement amounts by cross-referencing IPN webhooks against D+0, D+14, and D+30 liberation schedules to identify fee discrepancies and missing payouts. It provides a real-time dashboard for cash-flow forecasting based on actual transaction release dates.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "reconcile_payout_variance",
+    "forecast_liquidity_by_liberation_date",
+    "audit_fee_structure_compliance"
+  ],
+  "sample_payload": {
+    "transaction_id": "1234567890",
+    "liberation_date_expected": "2023-11-25T10:00:00Z",
+    "net_received_amount": 98.5,
+    "gross_amount": 100.0,
+    "fee_percentage_applied": 1.5,
+    "is_pix_transaction": true,
+    "merchant_account_id": "ACC-998877"
+  },
+  "scopes": [
+    "read",
+    "payments.read",
+    "offline_access"
+  ],
+  "payment_url": "https://buy.stripe.com/3cI6oJ1RL8Ge1lO6g39MZ3Y"
+}
